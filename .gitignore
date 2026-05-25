@@ -1,0 +1,33 @@
+# Build
+build/
+*.o
+*.a
+*.dylib
+*.air
+*.metallib
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+_deps/
+
+# Output files
+surface_output.csv
+convergence.csv
+*.png
+
+# AI tools
+.claude/
+.cache/
+.cursor/
+.cursorignore
+.cursorindexingignore
+.copilot/
+.github/copilot-instructions.md
+.aider*
+.continue/
+
+# macOS
+.DS_Store
